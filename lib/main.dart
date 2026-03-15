@@ -10,10 +10,10 @@ void main() async{
   WidgetsFlutterBinding.ensureInitialized();
 await Firebase.initializeApp(
   options: FirebaseOptions(
-    apiKey: "AIzaSyBQr_9PNV-AafQ3GnJ7u_dWRrQ-jUhOAWs", 
-    appId: "1:17637796239:web:d4c52692d9fcb80bd7c3fa", 
-    messagingSenderId: "17637796239", 
-    projectId: "library-management-d5ee8" )
+    apiKey: "api_key", 
+    appId: "app_id", 
+    messagingSenderId: "sender_id", 
+    projectId: "project id" )
 );
   runApp(MainApp());
 }
